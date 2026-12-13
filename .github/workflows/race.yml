@@ -1,0 +1,31 @@
+name: Contribution race
+on:
+  schedule:
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["race.py", ".github/workflows/race.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: contribution-race
+jobs:
+  render:
+    if: github.repository == 'rrasa/rrasa'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 race.py
+      - name: Publish updated graphic
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/race.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh the contribution race'
+          git push
