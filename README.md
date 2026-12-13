@@ -6,7 +6,9 @@
   <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle</strong></a>
 </p>
 
-I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards to explore how people live, how flights move, and where drivers gain time on a race track.
+I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards around questions that spark my curiosity. How do education and living standards vary across Indonesia’s 38 provinces? Which flights are likely to arrive late? How can a Formula 1 driver set a faster lap and still lose the race?
+
+I enjoy both sides of building these tools, from cleaning data and testing models to designing the interactions that let people explore the results. My favorite part is giving someone a way to investigate a question of their own, whether that means comparing their home province with another, tracing a flight route, or changing a pit stop strategy to see how the race might unfold.
 
 ## Featured projects
 
