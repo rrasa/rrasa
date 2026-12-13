@@ -36,11 +36,6 @@ I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institu
 | [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
 | [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
 
-<details>
-<summary><strong>Tools I use across these projects</strong></summary>
+## Tech stack
 
-- **Data &amp; modeling** · Python, pandas, scikit-learn, XGBoost
-- **Storage &amp; APIs** · PostgreSQL, PostGIS, SQLite, FastAPI
-- **Visualization** · JavaScript, React, Three.js, Streamlit
-
-</details>
+<img src="./assets/stack.svg" width="100%" alt="Data and modeling: Python, pandas, scikit-learn, XGBoost. Storage and APIs: PostgreSQL, PostGIS, SQLite, FastAPI. Web and visualization: JavaScript, React, Three.js, Streamlit." />
