@@ -1,4 +1,4 @@
-<img src="./assets/intro.svg?v=3" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
+<img src="https://raw.githubusercontent.com/rrasa/rrasa/4494de743adcd604d45a9dfb35002cb53c1b7454/assets/intro.svg" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
 
 <p align="center">
   <a href="https://rasya-portfolio-taupe.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
