@@ -1,9 +1,9 @@
-<img src="./assets/intro.svg" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
+<img src="./assets/intro.svg?v=2" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
 
 <p align="center">
-  <a href="https://rasya-portfolio-taupe.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-rasya-samrid-pratama-3554aa382/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle ↗</strong></a>
+  <a href="https://rasya-portfolio-taupe.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-rasya-samrid-pratama-3554aa382/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle</strong></a>
 </p>
 
 I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I like building dashboards that let you trace a result back to the flights, laps, or transactions behind it.
@@ -16,13 +16,13 @@ I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institu
 <a href="https://flightscope-five.vercel.app/"><img src="./assets/flights.svg" width="100%" alt="FlightScope. Of 275,813 NYC flights, 208,543 were used for training and 67,270 for testing." /></a>
 <p><strong>Which flights are likely to arrive late?</strong></p>
 <p>Explore Jakarta to Tokyo on a 3D globe, then see how an XGBoost model estimates delay risk for flights departing New York in 2013.</p>
-<p><a href="https://flightscope-five.vercel.app/"><strong>Open globe ↗</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
+<p><a href="https://flightscope-five.vercel.app/"><strong>Open globe</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://f1-race-intelligence-gamma.vercel.app/"><img src="./assets/monza.svg" width="100%" alt="F1 Race Intelligence. Verstappen gained 0.312, 0.750 and 0.419 seconds across three sectors at Monza." /></a>
 <p><strong>How did Leclerc win with a slower best lap?</strong></p>
 <p>Verstappen’s best lap was 1.481 seconds faster. See where he gained time, then try different pit stops in the strategy simulator.</p>
-<p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry ↗</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
+<p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
 </td>
 </tr>
 </table>
