@@ -6,9 +6,17 @@
   <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle</strong></a>
 </p>
 
-I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I like building dashboards that let you trace a result back to the flights, laps, or transactions behind it.
+I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards to explore how people live, how flights move, and where drivers gain time on a race track.
 
 ## Featured projects
+
+<a href="https://nusantara-intelligence.vercel.app/"><img src="./assets/nusantara.svg" width="100%" alt="Nusantara Intelligence. Open the interactive atlas of Indonesia’s 38 provinces, shown here by 2026 Human Development Index rank." /></a>
+
+**Do provinces with more years of schooling also tend to spend more per person?** Across Indonesia’s 38 provinces in 2026, mean years of schooling and adjusted expenditure per capita had a Pearson correlation of **r = 0.672**. Try another year or explore how K-means groups provinces by health, education, and spending.
+
+[**Explore the atlas**](https://nusantara-intelligence.vercel.app/) · [Try the analysis](https://nusantara-intelligence.vercel.app/#analisis) · [Source & methodology](https://github.com/rrasa/nusantara-intelligence)
+
+<sub>Map adapted from [Deny Herianto](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Boundaries simplified and colored by BPS data.</sub>
 
 <table>
 <tr>
