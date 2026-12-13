@@ -1,4 +1,4 @@
-<img src="./assets/intro.svg?v=2" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
+<img src="./assets/intro.svg?v=3" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
 
 <p align="center">
   <a href="https://rasya-portfolio-taupe.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -40,8 +40,14 @@ I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institu
 
 <img src="./assets/stack.svg" width="100%" alt="Data and modeling: Python, pandas, scikit-learn, XGBoost. Storage and APIs: PostgreSQL, PostGIS, SQLite, FastAPI. Web and visualization: JavaScript, React, Three.js, Streamlit." />
 
+## Live GitHub Analytics
+
+<img src="./assets/analytics.svg" width="100%" alt="Public repositories, stars, pull requests, peak contribution date, daily activity over the last 30 days and top languages by primary repository language." />
+
+[GitHub Actions](https://github.com/rrasa/rrasa/actions/workflows/race.yml) checks for changes every 15 minutes. Repository and star counts cover my public repos. Each repo counts once toward its primary language.
+
 ## Contribution race
 
 <img src="./assets/race.svg" width="100%" alt="A red racing car follows the busiest day of each week across my 365-day GitHub contribution calendar. Brighter squares represent more contributions." />
 
-The car follows my busiest day each week. Brighter squares mean more contributions. [Daily updates](https://github.com/rrasa/rrasa/actions/workflows/race.yml) · [How the track is drawn](https://github.com/rrasa/rrasa/blob/main/race.py)
+The car follows my busiest day each week. Brighter squares mean more contributions. [How the track is drawn](https://github.com/rrasa/rrasa/blob/main/race.py)
