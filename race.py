@@ -1,14 +1,21 @@
 """Render a public GitHub contribution calendar as an animated racing line."""
 import datetime as dt
+from collections import Counter
+from html import escape
 import json
 import os
 from pathlib import Path
 import urllib.request
 
 QUERY = """
-query($login: String!, $start: DateTime!, $end: DateTime!) {
+query($login: String!, $start: DateTime!, $end: DateTime!, $after: String) {
   user(login: $login) {
+    repositories(first:100, after:$after, ownerAffiliations:[OWNER], privacy:PUBLIC) {
+      pageInfo { endCursor hasNextPage }
+      nodes { stargazerCount primaryLanguage { name } }
+    }
     contributionsCollection(from: $start, to: $end) {
+      totalPullRequestContributions
       contributionCalendar {
         weeks { contributionDays { date contributionCount } }
       }
@@ -22,6 +29,10 @@ def calendar():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     start = (now - dt.timedelta(days=364)).replace(hour=0, minute=0, second=0)
     variables = dict(login="rrasa", start=start.isoformat(), end=now.isoformat())
+    return fetch(variables, start.date(), now.date())
+
+
+def query(variables):
     request = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps(dict(query=QUERY, variables=variables)).encode(),
@@ -31,10 +42,22 @@ def calendar():
         result = json.load(response)
     if result.get("errors"):
         raise RuntimeError([e["message"] for e in result["errors"]])
-    weeks = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    return result["data"]["user"]
+
+
+def fetch(variables, start, end):
+    user = query(variables)
+    collection = user["contributionsCollection"]
+    repos = user["repositories"]
+    nodes = list(repos["nodes"])
+    while repos["pageInfo"]["hasNextPage"]:
+        variables["after"] = repos["pageInfo"]["endCursor"]
+        repos = query(variables)["repositories"]
+        nodes.extend(repos["nodes"])
+    weeks = collection["contributionCalendar"]["weeks"]
     days = {dt.date.fromisoformat(d["date"]): d["contributionCount"]
             for week in weeks for d in week["contributionDays"]}
-    return [days[start.date() + dt.timedelta(days=i)] for i in range(365)], now.date()
+    return [days[start + dt.timedelta(days=i)] for i in range(365)], end, nodes, collection["totalPullRequestContributions"]
 
 
 def render(counts, end):
@@ -104,5 +127,49 @@ def render(counts, end):
     return "\n".join(parts) + "\n</svg>\n"
 
 
+def analytics(counts, end, repos, prs):
+    languages = Counter(r["primaryLanguage"]["name"] for r in repos if r["primaryLanguage"])
+    top = sorted(languages.items(), key=lambda pair: (-pair[1], pair[0]))[:4]
+    peak = counts.index(max(counts))
+    day = end - dt.timedelta(days=364 - peak)
+    parts = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 346" width="1080" height="346" font-family="Arial, sans-serif">
+<title>GitHub analytics for rrasa</title>
+<rect width="1080" height="346" rx="18" fill="#0c1628"/>
+<path d="M32 118H1048 M620 145V319" stroke="#2b4159" stroke-width="2"/>''']
+
+    def text(x, y, s, size=18, color="#b5c9dd", weight=500):
+        parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(str(s))}</text>')
+
+    stats = [(len(repos), "Public repos"), (sum(r["stargazerCount"] for r in repos), "Stars received"),
+             (prs, "PRs · 365 days"), (sum(counts[-30:]), "Contributions · 30 days"),
+             (day.strftime("%d %b") if any(counts) else "—", "Peak day · 365 days")]
+    for x, (value, name) in zip([32, 215, 408, 594, 864], stats):
+        text(x, 60, value, 36, "#65f5cf", 700)
+        text(x, 92, name)
+    text(32, 159, "Daily contributions", 23, "white", 700)
+    text(423, 159, "Last 30 days · UTC", 17)
+    recent = counts[-30:]
+    for i, n in enumerate(recent):
+        h = max(4, round(99 * n / max(1, max(recent))))
+        x = 34 + 18*i
+        color = "#ff9169" if n and n == max(recent) else "#65f5cf" if n else "#33485f"
+        parts.append(f'<rect x="{x}" y="{278-h}" width="13" height="{h}" rx="3" fill="{color}"/>')
+    text(32, 311, (end-dt.timedelta(days=29)).strftime("%d %b"))
+    text(228, 311, f"Peak · {max(recent)}", 18, "#ff9169")
+    text(476, 311, end.strftime("%d %b %Y"))
+    text(650, 159, "Top languages", 23, "white", 700)
+    text(903, 159, "by repo count", 17)
+    for i, (name, number) in enumerate(top):
+        y = 198 + i*37
+        text(650, y, name[:16], 18, "white")
+        width = round(156 * number / top[0][1])
+        parts.append(f'<rect x="838" y="{y-12}" width="156" height="11" rx="5" fill="#20364e"/>')
+        parts.append(f'<rect x="838" y="{y-12}" width="{width}" height="11" rx="5" fill="#65f5cf"/>')
+        text(1010, y, number)
+    return "\n".join(parts) + "\n</svg>\n"
+
+
 if __name__ == "__main__":
-    Path("assets/race.svg").write_text(render(*calendar()), encoding="utf-8")
+    data = calendar()
+    Path("assets/race.svg").write_text(render(*data[:2]), encoding="utf-8")
+    Path("assets/analytics.svg").write_text(analytics(*data), encoding="utf-8")
