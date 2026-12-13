@@ -1,22 +1,46 @@
-# Hi, I’m Rasya
+<img src="./assets/intro.svg" width="100%" alt="Hi, I’m Rasya. I study Data Science at ITS Surabaya and build interactive tools for exploring data." />
 
-I study Data Science at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive dashboards that let people follow a number back to the data behind it.
+<p align="center">
+  <a href="https://rasya-portfolio-taupe.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-rasya-samrid-pratama-3554aa382/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle ↗</strong></a>
+</p>
 
-[Portfolio](https://rasya-portfolio-taupe.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-rasya-samrid-pratama-3554aa382/) · [Kaggle](https://www.kaggle.com/rasyasamrid)
+I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I like building dashboards that let you trace a result back to the flights, laps, or transactions behind it.
 
-## Two dashboards to explore
+## Featured projects
 
-**[FlightScope](https://flightscope-five.vercel.app/)** · [Source and model evaluation](https://github.com/rrasa/flightscope)  
-Trace Jakarta to Tokyo on a 3D globe, then explore a separate question using New York departures from 2013. How well can an XGBoost model distinguish flights that arrive at least 15 minutes late?
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://flightscope-five.vercel.app/"><img src="./assets/flights.svg" width="100%" alt="FlightScope. Of 275,813 NYC flights, 208,543 were used for training and 67,270 for testing." /></a>
+<p><strong>Which flights are likely to arrive late?</strong></p>
+<p>Explore Jakarta to Tokyo on a 3D globe, then see how an XGBoost model estimates delay risk for flights departing New York in 2013.</p>
+<p><a href="https://flightscope-five.vercel.app/"><strong>Open globe ↗</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://f1-race-intelligence-gamma.vercel.app/"><img src="./assets/monza.svg" width="100%" alt="F1 Race Intelligence. Verstappen gained 0.312, 0.750 and 0.419 seconds across three sectors at Monza." /></a>
+<p><strong>How did Leclerc win with a slower best lap?</strong></p>
+<p>Verstappen’s best lap was 1.481 seconds faster. See where he gained time, then try different pit stops in the strategy simulator.</p>
+<p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry ↗</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
+</td>
+</tr>
+</table>
 
-**[F1 Race Intelligence](https://f1-race-intelligence-gamma.vercel.app/)** · [Source and methodology](https://github.com/rrasa/f1-race-intelligence)  
-At Monza in 2024, Verstappen’s fastest lap beat Leclerc’s by **1.481 seconds**. Leclerc won the race. Compare their telemetry sector by sector, then change pit timing in the strategy simulator.
+## More to explore
 
-## More work
+| Project | Try it |
+| :--- | :--- |
+| [**FitClub Pulse**](https://github.com/rrasa/fitclub-pulse) | Trace a revenue total from a Streamlit dashboard back to gym transactions in PostgreSQL. |
+| [**Spotify Songs**](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | See why our team’s mean popularity score for Latin tracks fell from **46.36 to 44.27** after deduplication. |
+| [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
+| [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
 
-| Project | What you can investigate |
-| --- | --- |
-| [FitClub Pulse](https://github.com/rrasa/fitclub-pulse) | Trace revenue back to individual transactions through a PostgreSQL warehouse and a Streamlit dashboard. |
-| [Spotify Songs](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | In our team analysis, counting each Latin track once changed mean popularity from **46.36 to 44.27**. Explore how duplicates affect the result. |
-| [Cuaca Brutal](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities using Open-Meteo data. |
-| [Labirin Kampus](https://labirin-kampus.vercel.app/) | Draw a maze and watch a queue and a stack lead BFS and DFS along different paths. |
+<details>
+<summary><strong>Tools I use across these projects</strong></summary>
+
+- **Data &amp; modeling** · Python, pandas, scikit-learn, XGBoost
+- **Storage &amp; APIs** · PostgreSQL, PostGIS, SQLite, FastAPI
+- **Visualization** · JavaScript, React, Three.js, Streamlit
+
+</details>
