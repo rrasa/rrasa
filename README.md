@@ -39,3 +39,9 @@ I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institu
 ## Tech stack
 
 <img src="./assets/stack.svg" width="100%" alt="Data and modeling: Python, pandas, scikit-learn, XGBoost. Storage and APIs: PostgreSQL, PostGIS, SQLite, FastAPI. Web and visualization: JavaScript, React, Three.js, Streamlit." />
+
+## Contribution race
+
+<img src="./assets/race.svg" width="100%" alt="A red racing car follows the busiest day of each week across my 365-day GitHub contribution calendar. Brighter squares represent more contributions." />
+
+The car follows my busiest day each week. Brighter squares mean more contributions. [Daily updates](https://github.com/rrasa/rrasa/actions/workflows/race.yml) · [How the track is drawn](https://github.com/rrasa/rrasa/blob/main/race.py)
