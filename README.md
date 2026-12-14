@@ -6,11 +6,32 @@
   <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle</strong></a>
 </p>
 
-I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards around questions that spark my curiosity. How do education and living standards vary across Indonesia’s 38 provinces? Which flights are likely to arrive late? How can a Formula 1 driver set a faster lap and still lose the race?
+I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build maps, simulations, and 3D spaces for the browser.
 
-I enjoy both sides of building these tools, from cleaning data and testing models to designing the interactions that let people explore the results. My favorite part is giving someone a way to investigate a question of their own, whether that means comparing their home province with another, tracing a flight route, or changing a pit stop strategy to see how the race might unfold.
+I like giving people a question they can answer by changing something on screen. What happens to a queue when you give one road a longer green light? Could a different pit stop have changed the result at Monza?
 
-## Featured projects
+## Interactive demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://afterglow-psi-six.vercel.app/"><img src="./assets/afterglow.gif" width="100%" alt="Rain falls outside a sunset study room as Mochi sleeps beside a laptop." /></a>
+<h3>Afterglow</h3>
+<p>Set the desk lamp, mix rain with lo-fi music, and start a 25-minute focus session. The browser synthesizes the music and ambient sounds.</p>
+<p><sub>Three.js · Web Audio API</sub></p>
+<p><a href="https://afterglow-psi-six.vercel.app/"><strong>Enter the room</strong></a> · <a href="https://github.com/rrasa/afterglow">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://traffic-intelligence-ruby.vercel.app/"><img src="./assets/traffic.gif" width="100%" alt="Cars queue and cross a four-way intersection as the traffic lights change." /></a>
+<h3>Traffic Intelligence</h3>
+<p>Send more cars from the east and west. Compare fixed and adaptive signals on the same traffic stream to see which one cuts waiting time.</p>
+<p><sub>React · TypeScript · Canvas</sub></p>
+<p><a href="https://traffic-intelligence-ruby.vercel.app/"><strong>Run simulation</strong></a> · <a href="https://github.com/rrasa/traffic-intelligence">Code</a></p>
+</td>
+</tr>
+</table>
+
+## Data projects
 
 <a href="https://nusantara-intelligence.vercel.app/"><img src="./assets/nusantara.svg" width="100%" alt="Nusantara Intelligence. Open the interactive atlas of Indonesia’s 38 provinces, shown here by 2026 Human Development Index rank." /></a>
 
@@ -41,17 +62,17 @@ I enjoy both sides of building these tools, from cleaning data and testing model
 
 | Project | Try it |
 | :--- | :--- |
+| [**Campus Event Check-in**](https://github.com/rrasa/campus-event-checkin) | Import a guest list, check in attendees, and export attendance records. |
 | [**FitClub Pulse**](https://github.com/rrasa/fitclub-pulse) | Trace a revenue total from a Streamlit dashboard back to gym transactions in PostgreSQL. |
 | [**Spotify Songs**](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | See why our team’s mean popularity score for Latin tracks fell from **46.36 to 44.27** after deduplication. |
 | [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
-| [**Traffic Intelligence**](https://traffic-intelligence-ruby.vercel.app/) | Change traffic density and compare fixed and adaptive signals using the same arrivals. [Source code](https://github.com/rrasa/traffic-intelligence) |
 | [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
 
 ## Tech stack
 
 <img src="./assets/stack.svg" width="100%" alt="Data and modeling: Python, pandas, scikit-learn, XGBoost. Storage and APIs: PostgreSQL, PostGIS, SQLite, FastAPI. Web and visualization: JavaScript, React, Three.js, Streamlit." />
 
-## Live GitHub Analytics
+## GitHub activity
 
 <img src="./assets/analytics.svg" width="100%" alt="Public repositories, stars, pull requests, peak contribution date, daily activity over the last 30 days and top languages by primary repository language." />
 
@@ -61,4 +82,4 @@ I enjoy both sides of building these tools, from cleaning data and testing model
 
 <img src="./assets/race.svg" width="100%" alt="A red racing car follows the busiest day of each week across my 365-day GitHub contribution calendar. Brighter squares represent more contributions." />
 
-The car follows my busiest day each week. Brighter squares mean more contributions. Gold marks the first peak day in the past 365 days. The panels show that date, my longest streak in the same period, and my contribution total over the last seven days. [How the track is drawn](https://github.com/rrasa/rrasa/blob/main/race.py)
+The car follows the busiest day of each week. Brighter squares mean more contributions, and gold marks the first day I reached my highest daily count. [See how the track is drawn](./race.py)
