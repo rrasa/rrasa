@@ -12,7 +12,7 @@
 <path fill="#ff5d50" d="M36 28h13L39 49H26zM55 28h13L58 49H45zM74 28h13L77 49H64z"/>
 <path d="M32 104H1048" stroke="#2a4056"/>
 <text x="100" y="49" font-size="30" fill="white" font-weight="700">Contribution Race</text>
-<text x="32" y="81" font-size="17" fill="#b5c9dd" font-weight="500">17 Dec 2025  –  16 Dec 2026  ·  UTC</text>
+<text x="32" y="81" font-size="17" fill="#b5c9dd" font-weight="500">18 Dec 2025  –  17 Dec 2026  ·  UTC</text>
 <text x="497" y="53" font-size="34" fill="#65f5cf" font-weight="700">96</text>
 <text x="497" y="81" font-size="18" fill="#b5c9dd" font-weight="500">Contributions</text>
 <text x="704" y="53" font-size="34" fill="#65f5cf" font-weight="700">15</text>
@@ -22,7 +22,6 @@
 <text x="18" y="189" font-size="14" fill="#b5c9dd" font-weight="500">M</text>
 <text x="18" y="225" font-size="14" fill="#b5c9dd" font-weight="500">W</text>
 <text x="18" y="261" font-size="14" fill="#b5c9dd" font-weight="500">F</text>
-<rect x="65" y="213" width="14" height="14" rx="3" fill="#205963"><title>2025-12-17 · 2</title></rect>
 <rect x="65" y="231" width="14" height="14" rx="3" fill="#83ffce"><title>2025-12-18 · 16</title></rect>
 <rect x="65" y="249" width="14" height="14" rx="3" fill="#1e3247"><title>2025-12-19 · 0</title></rect>
 <rect x="65" y="267" width="14" height="14" rx="3" fill="#1e3247"><title>2025-12-20 · 0</title></rect>
@@ -398,7 +397,8 @@
 <rect x="1001" y="159" width="14" height="14" rx="3" fill="#83ffce"><title>2026-12-13 · 25</title></rect>
 <rect x="1001" y="177" width="14" height="14" rx="3" fill="#38c5a4"><title>2026-12-14 · 6</title></rect>
 <rect x="1001" y="195" width="14" height="14" rx="3" fill="#205963"><title>2026-12-15 · 1</title></rect>
-<rect x="1001" y="213" width="14" height="14" rx="3" fill="#205963"><title>2026-12-16 · 2</title></rect>
+<rect x="1001" y="213" width="14" height="14" rx="3" fill="#238c86"><title>2026-12-16 · 3</title></rect>
+<rect x="1001" y="231" width="14" height="14" rx="3" fill="#205963"><title>2026-12-17 · 1</title></rect>
 <rect x="999" y="157" width="18" height="18" rx="4" fill="none" stroke="#ffcf62" stroke-width="2.5"/>
 <g fill="none" stroke-linejoin="round">
 <path d="M72 238 C81 238 81 220 90 220 C99 220 99 220 108 220 C117 220 117 220 126 220 C135 220 135 220 144 220 C153 220 153 220 162 220 C171 220 171 220 180 220 C189 220 189 220 198 220 C207 220 207 220 216 220 C225 220 225 220 234 220 C243 220 243 220 252 220 C261 220 261 220 270 220 C279 220 279 220 288 220 C297 220 297 220 306 220 C315 220 315 220 324 220 C333 220 333 220 342 220 C351 220 351 220 360 220 C369 220 369 220 378 220 C387 220 387 220 396 220 C405 220 405 220 414 220 C423 220 423 220 432 220 C441 220 441 220 450 220 C459 220 459 220 468 220 C477 220 477 220 486 220 C495 220 495 220 504 220 C513 220 513 220 522 220 C531 220 531 220 540 220 C549 220 549 220 558 220 C567 220 567 220 576 220 C585 220 585 220 594 220 C603 220 603 220 612 220 C621 220 621 220 630 220 C639 220 639 220 648 220 C657 220 657 220 666 220 C675 220 675 220 684 220 C693 220 693 220 702 220 C711 220 711 220 720 220 C729 220 729 220 738 220 C747 220 747 220 756 220 C765 220 765 220 774 220 C783 220 783 220 792 220 C801 220 801 220 810 220 C819 220 819 220 828 220 C837 220 837 220 846 220 C855 220 855 220 864 220 C873 220 873 220 882 220 C891 220 891 220 900 220 C909 220 909 220 918 220 C927 220 927 220 936 220 C945 220 945 238 954 238 C963 238 963 184 972 184 C981 184 981 220 990 220 C999 220 999 166 1008 166 Q1042 166 1042 192 V306 Q1042 333 1015 333 H65 Q38 333 38 306 V264 Q38 238 72 238 Z" stroke="#06111f" stroke-width="9" opacity=".65"/>
@@ -423,10 +423,10 @@
 <text x="49" y="470" font-size="24" fill="white" font-weight="700">13 Dec 2026</text>
 <rect x="375" y="410" width="329" height="77" rx="10" fill="#15283c" stroke="#294259"/>
 <text x="392" y="436" font-size="15" fill="#65f5cf" font-weight="700">LONGEST STREAK</text>
-<text x="392" y="470" font-size="24" fill="white" font-weight="700">9 active days</text>
+<text x="392" y="470" font-size="24" fill="white" font-weight="700">10 active days</text>
 <rect x="718" y="410" width="329" height="77" rx="10" fill="#15283c" stroke="#294259"/>
 <text x="735" y="436" font-size="15" fill="#91caff" font-weight="700">LAST 7 DAYS</text>
-<text x="735" y="470" font-size="24" fill="white" font-weight="700">49 contributions</text>
+<text x="735" y="470" font-size="24" fill="white" font-weight="700">47 contributions</text>
 <text x="32" y="385" font-size="17" fill="#ff9169" font-weight="700">Weekly peak</text>
 <text x="152" y="385" font-size="16" fill="#b5c9dd" font-weight="500">·  Empty weeks stay in the middle lane</text>
 <text x="647" y="385" font-size="16" fill="#b5c9dd" font-weight="500">Daily contributions</text>
