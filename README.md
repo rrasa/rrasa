@@ -6,11 +6,73 @@
   <a href="https://www.kaggle.com/rasyasamrid"><strong>Kaggle</strong></a>
 </p>
 
-I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build maps, simulations, and 3D spaces for the browser.
+I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards that let people check a claim against the data.
 
-I like giving people a question they can answer by changing something on screen. What happens to a queue when you give one road a longer green light? Could a different pit stop have changed the result at Monza?
+My favorite question when evaluating a model is **what would a simpler method do?** In two of the projects below, the simpler forecast won.
 
-## Interactive demos
+## Featured data science projects
+
+<a href="https://nusantara-intelligence.vercel.app/"><img src="./assets/nusantara.svg" width="100%" alt="Nusantara Intelligence. Open the interactive atlas of Indonesia’s 38 provinces, shown here by 2026 Human Development Index rank." /></a>
+
+**Do provinces with more years of schooling also tend to spend more per person?** Across Indonesia’s 38 provinces in 2026, mean years of schooling and adjusted expenditure per capita had a Pearson correlation of **r = 0.672**. Try another year or explore how K-means groups provinces by health, education, and spending.
+
+[**Explore the atlas**](https://nusantara-intelligence.vercel.app/) · [Try the analysis](https://nusantara-intelligence.vercel.app/#analisis) · [Source & methodology](https://github.com/rrasa/nusantara-intelligence)
+
+<sub>Map adapted from [Deny Herianto](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Boundaries simplified and colored by BPS data.</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://flightscope-five.vercel.app/"><img src="./assets/flights.svg" width="100%" alt="FlightScope. Of 275,813 NYC flights, 208,543 were used for training and 67,270 for testing." /></a>
+<p><strong>Which flights are likely to arrive late?</strong></p>
+<p>XGBoost reached <strong>0.696 ROC AUC</strong> on 67,270 held-out departures from New York in 2013. The globe shows a separate network of historical routes.</p>
+<p><a href="https://flightscope-five.vercel.app/"><strong>Open globe</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://f1-race-intelligence-gamma.vercel.app/"><img src="./assets/monza.svg" width="100%" alt="F1 Race Intelligence. Verstappen gained 0.312, 0.750 and 0.419 seconds across three sectors at Monza." /></a>
+<p><strong>How did Leclerc win with a slower best lap?</strong></p>
+<p>Verstappen’s best lap was 1.481 seconds faster. Sector two accounted for 50.6% of that gap. Compare both laps and test alternative pit stops.</p>
+<p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
+</td>
+</tr>
+</table>
+
+| Project | What I learned | Explore |
+| :--- | :--- | :--- |
+| [AGRINUSA](https://github.com/rrasa/agrinusa) | Across 32 provinces, repeating last year’s rice yield beat XGBoost on 2024 MAE (0.116 vs 0.120 t/ha). | [Satellite map](https://agrinusa-seven.vercel.app/) |
+| [HUNIAN](https://github.com/rrasa/hunian) | On 1,623 held-out Surabaya listings, CatBoost’s median absolute error was Rp373 million. Large errors pulled the mean up to Rp1.004 billion. | [Housing map](https://hunian-black.vercel.app/) |
+| [CARTWISE](https://github.com/rrasa/cartwise) | Repeating the prior week beat Prophet over one 30-day test period (18.75% vs 24.93% WAPE). | [Sales dashboard](https://cartwise-vert.vercel.app/) |
+
+## Research experience
+
+- **Engineering Headway · Co-author, 2025** — Compared MobileNet and Xception for Android skin image classification. The reported accuracies apply to the study test set.
+- **Sensor prototypes** — Studied laser reflections from LDPE and PET and built a solar tracker with four light sensors and two servos.
+- **SIGERIS · PKM-GFT proposal** — Proposed combining geospatial data and field sensors to assess infrastructure risk in Southeast Sulawesi.
+
+[Explore my research](https://rasya-portfolio-taupe.vercel.app/#research)
+
+## Machine learning & analytics
+
+Six short notebooks show how I checked the published results. Each runs with Python 3.10+ from the repository root. Where raw labels are unavailable, the notebook identifies scores read from saved models.
+
+- [Provincial correlations](https://github.com/rrasa/nusantara-intelligence/blob/main/analysis-check.ipynb)
+- [Flight delay test split](https://github.com/rrasa/flightscope/blob/main/analysis-check.ipynb)
+- [Monza sector gaps](https://github.com/rrasa/f1-race-intelligence/blob/main/analysis-check.ipynb)
+- [Rice yield inference](https://github.com/rrasa/agrinusa/blob/main/analysis-check.ipynb)
+- [Housing error distribution](https://github.com/rrasa/hunian/blob/main/analysis-check.ipynb)
+- [Sales and forecast comparisons](https://github.com/rrasa/cartwise/blob/main/analysis-check.ipynb)
+
+### More projects
+
+| Project | Try it |
+| :--- | :--- |
+| [**Campus Event Check-in**](https://github.com/rrasa/campus-event-checkin) | Import a guest list, check in attendees, and export attendance records. |
+| [**FitClub Pulse**](https://github.com/rrasa/fitclub-pulse) | Trace a revenue total from a Streamlit dashboard back to gym transactions in PostgreSQL. |
+| [**Spotify Songs**](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | See why our team’s mean popularity score for Latin tracks fell from **46.36 to 44.27** after deduplication. |
+| [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
+| [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
+
+## Interactive experiments
 
 <table>
 <tr>
@@ -30,43 +92,6 @@ I like giving people a question they can answer by changing something on screen.
 </td>
 </tr>
 </table>
-
-## Data projects
-
-<a href="https://nusantara-intelligence.vercel.app/"><img src="./assets/nusantara.svg" width="100%" alt="Nusantara Intelligence. Open the interactive atlas of Indonesia’s 38 provinces, shown here by 2026 Human Development Index rank." /></a>
-
-**Do provinces with more years of schooling also tend to spend more per person?** Across Indonesia’s 38 provinces in 2026, mean years of schooling and adjusted expenditure per capita had a Pearson correlation of **r = 0.672**. Try another year or explore how K-means groups provinces by health, education, and spending.
-
-[**Explore the atlas**](https://nusantara-intelligence.vercel.app/) · [Try the analysis](https://nusantara-intelligence.vercel.app/#analisis) · [Source & methodology](https://github.com/rrasa/nusantara-intelligence)
-
-<sub>Map adapted from [Deny Herianto](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Boundaries simplified and colored by BPS data.</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://flightscope-five.vercel.app/"><img src="./assets/flights.svg" width="100%" alt="FlightScope. Of 275,813 NYC flights, 208,543 were used for training and 67,270 for testing." /></a>
-<p><strong>Which flights are likely to arrive late?</strong></p>
-<p>Explore Jakarta to Tokyo on a 3D globe, then see how an XGBoost model estimates delay risk for flights departing New York in 2013.</p>
-<p><a href="https://flightscope-five.vercel.app/"><strong>Open globe</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://f1-race-intelligence-gamma.vercel.app/"><img src="./assets/monza.svg" width="100%" alt="F1 Race Intelligence. Verstappen gained 0.312, 0.750 and 0.419 seconds across three sectors at Monza." /></a>
-<p><strong>How did Leclerc win with a slower best lap?</strong></p>
-<p>Verstappen’s best lap was 1.481 seconds faster. See where he gained time, then try different pit stops in the strategy simulator.</p>
-<p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
-</td>
-</tr>
-</table>
-
-## More to explore
-
-| Project | Try it |
-| :--- | :--- |
-| [**Campus Event Check-in**](https://github.com/rrasa/campus-event-checkin) | Import a guest list, check in attendees, and export attendance records. |
-| [**FitClub Pulse**](https://github.com/rrasa/fitclub-pulse) | Trace a revenue total from a Streamlit dashboard back to gym transactions in PostgreSQL. |
-| [**Spotify Songs**](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | See why our team’s mean popularity score for Latin tracks fell from **46.36 to 44.27** after deduplication. |
-| [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
-| [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
 
 ## Tech stack
 
