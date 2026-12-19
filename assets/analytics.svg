@@ -8,7 +8,7 @@
 <text x="215" y="92" font-size="18" fill="#b5c9dd" font-weight="500">Stars received</text>
 <text x="408" y="60" font-size="36" fill="#65f5cf" font-weight="700">5</text>
 <text x="408" y="92" font-size="18" fill="#b5c9dd" font-weight="500">PRs · 365 days</text>
-<text x="594" y="60" font-size="36" fill="#65f5cf" font-weight="700">100</text>
+<text x="594" y="60" font-size="36" fill="#65f5cf" font-weight="700">102</text>
 <text x="594" y="92" font-size="18" fill="#b5c9dd" font-weight="500">Contributions · 30 days</text>
 <text x="864" y="60" font-size="36" fill="#65f5cf" font-weight="700">13 Dec</text>
 <text x="864" y="92" font-size="18" fill="#b5c9dd" font-weight="500">Peak day · 365 days</text>
@@ -43,7 +43,7 @@
 <rect x="502" y="266" width="13" height="12" rx="3" fill="#65f5cf"/>
 <rect x="520" y="266" width="13" height="12" rx="3" fill="#65f5cf"/>
 <rect x="538" y="266" width="13" height="12" rx="3" fill="#65f5cf"/>
-<rect x="556" y="219" width="13" height="59" rx="3" fill="#65f5cf"/>
+<rect x="556" y="211" width="13" height="67" rx="3" fill="#65f5cf"/>
 <text x="32" y="311" font-size="18" fill="#b5c9dd" font-weight="500">20 Nov</text>
 <text x="228" y="311" font-size="18" fill="#ff9169" font-weight="500">Peak · 25</text>
 <text x="476" y="311" font-size="18" fill="#b5c9dd" font-weight="500">19 Dec 2026</text>
