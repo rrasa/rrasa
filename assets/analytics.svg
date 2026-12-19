@@ -55,13 +55,13 @@
 <text x="1010" y="198" font-size="18" fill="#b5c9dd" font-weight="500">9</text>
 <text x="650" y="235" font-size="18" fill="white" font-weight="500">Python</text>
 <rect x="838" y="223" width="156" height="11" rx="5" fill="#20364e"/>
-<rect x="838" y="223" width="69" height="11" rx="5" fill="#65f5cf"/>
-<text x="1010" y="235" font-size="18" fill="#b5c9dd" font-weight="500">4</text>
+<rect x="838" y="223" width="87" height="11" rx="5" fill="#65f5cf"/>
+<text x="1010" y="235" font-size="18" fill="#b5c9dd" font-weight="500">5</text>
 <text x="650" y="272" font-size="18" fill="white" font-weight="500">C++</text>
 <rect x="838" y="260" width="156" height="11" rx="5" fill="#20364e"/>
 <rect x="838" y="260" width="52" height="11" rx="5" fill="#65f5cf"/>
 <text x="1010" y="272" font-size="18" fill="#b5c9dd" font-weight="500">3</text>
-<text x="650" y="309" font-size="18" fill="white" font-weight="500">CSS</text>
+<text x="650" y="309" font-size="18" fill="white" font-weight="500">Jupyter Notebook</text>
 <rect x="838" y="297" width="156" height="11" rx="5" fill="#20364e"/>
 <rect x="838" y="297" width="35" height="11" rx="5" fill="#65f5cf"/>
 <text x="1010" y="309" font-size="18" fill="#b5c9dd" font-weight="500">2</text>
