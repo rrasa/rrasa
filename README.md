@@ -8,7 +8,9 @@
 
 I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institut Teknologi Sepuluh Nopember in Surabaya, Indonesia. I build interactive maps and dashboards that let people check a claim against the data.
 
-My favorite question when evaluating a model is **what would a simpler method do?** In two of the projects below, the simpler forecast won.
+I start with a simple prediction and ask what the extra complexity buys us. A random forest cut housing price error by **51.4%** against a median baseline. For rice yields and retail sales, the simpler forecasts won.
+
+[Selected projects](#featured-data-science-projects) · [Model to API](#from-listings-to-an-api) · [Research](#research-experience) · [Reproduce results](#machine-learning--analytics)
 
 ## Featured data science projects
 
@@ -47,6 +49,14 @@ My favorite question when evaluating a model is **what would a simpler method do
 | [HUNIAN](https://github.com/rrasa/hunian) | On 1,623 held-out Surabaya listings, CatBoost’s median absolute error was Rp373 million. Large errors pulled the mean up to Rp1.004 billion. | [Housing map](https://hunian-black.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/surabaya-housing-when-the-mean-error-misleads) |
 | [CARTWISE](https://github.com/rrasa/cartwise) | Repeating the prior week beat Prophet over one 30-day test period (18.75% vs 24.93% WAPE). | [Sales dashboard](https://cartwise-vert.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/olist-can-a-weekly-baseline-beat-prophet) |
 
+## From listings to an API
+
+[![HUNIAN · Random forest test MAE fell from 2,062 to 1,001 million IDR against a median baseline](./assets/housing-benchmark.svg)](https://github.com/rrasa/hunian/tree/main/benchmark)
+
+I grouped similar listings before splitting the data, tuned leaf size on four training folds, and logged the experiment in MLflow. This five-feature benchmark is separate from the CatBoost demo. Even with lower average error, the worst 10% of predictions missed by roughly **Rp2.23 billion or more**.
+
+[Training & evaluation](https://github.com/rrasa/hunian/blob/main/benchmark/train.py) · [FastAPI](https://github.com/rrasa/hunian/blob/main/benchmark/api.py) · [Docker CI](https://github.com/rrasa/hunian/actions/workflows/housing-api.yml) · [Reproduce locally](https://github.com/rrasa/hunian/tree/main/benchmark)
+
 ## Research experience
 
 - **Engineering Headway · Co-author, 2025** — Compared MobileNet and Xception for Android skin image classification. The reported accuracies apply to the study test set.
@@ -66,7 +76,9 @@ The Kaggle buttons above open interactive analyses. The six GitHub notebooks bel
 - [Housing error distribution](https://github.com/rrasa/hunian/blob/main/analysis-check.ipynb)
 - [Sales and forecast comparisons](https://github.com/rrasa/cartwise/blob/main/analysis-check.ipynb)
 
-### More projects
+<details>
+<summary><strong>More projects · SQL, data cleaning and algorithms</strong></summary>
+
 
 | Project | Try it |
 | :--- | :--- |
@@ -75,6 +87,8 @@ The Kaggle buttons above open interactive analyses. The six GitHub notebooks bel
 | [**Spotify Songs**](https://github.com/rrasa/Final-Project-Teknik-Sampling-dan-Data-Wragling) | See why our team’s mean popularity score for Latin tracks fell from **46.36 to 44.27** after deduplication. |
 | [**Cuaca Brutal**](https://cuaca-brutal.vercel.app/) | Compare five-day forecasts for two cities on an interactive map. |
 | [**Labirin Kampus**](https://labirin-kampus.vercel.app/) | Draw a maze and watch BFS and DFS take different paths through it. |
+
+</details>
 
 ## Interactive experiments
 

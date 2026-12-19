@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" width="900" height="275" font-family="Arial,Helvetica,sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">HUNIAN | Test error in Surabaya</title>
+<desc id="desc">A five-feature random forest cut mean absolute error by 51.4 percent against the training median.</desc>
+<rect fill="#0c1628" width="900" height="275" rx="18"/>
+<g fill="#b0c6df" font-family="monospace" font-size="17" font-weight="bold">
+<text x="32" y="40">SURABAYA / 2023</text><text x="865" y="40" text-anchor="end">1,623 TEST LISTINGS</text>
+</g>
+<path d="M32 60H868M300 84V243" stroke="#31415b" stroke-width="2"/>
+<g fill="#f6fafc"><text x="32" y="151" font-size="69" font-weight="bold" letter-spacing="-4">51.4%</text>
+<text x="35" y="189" font-size="24" font-weight="bold">lower test MAE</text>
+<text x="35" y="222" font-size="17" fill="#b0c6df">5 features · 4 CV folds</text>
+<g font-size="20" font-weight="bold">
+<text x="330" y="103">Training median</text><text x="864" y="103" text-anchor="end">Rp2.062B</text>
+<text x="330" y="181">Random forest</text><text x="864" y="181" text-anchor="end">Rp1.001B</text>
+</g></g>
+<rect x="330" y="117" width="534" height="19" fill="#c0affd" rx="5"/>
+<rect x="330" y="195" width="534" height="19" fill="#243550" rx="5"/>
+<rect x="330" y="195" width="259.38" height="19" fill="#61e6b1" rx="5"/>
+<text x="330" y="245" font-size="16" fill="#b0c6df">Mean absolute error in IDR billions · lower is better</text>
+</svg>
