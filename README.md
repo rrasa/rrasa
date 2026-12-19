@@ -18,6 +18,8 @@ My favorite question when evaluating a model is **what would a simpler method do
 
 [**Explore the atlas**](https://nusantara-intelligence.vercel.app/) · [Try the analysis](https://nusantara-intelligence.vercel.app/#analisis) · [Source & methodology](https://github.com/rrasa/nusantara-intelligence)
 
+[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/schooling-and-spending-across-indonesia)
+
 <sub>Map adapted from [Deny Herianto](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Boundaries simplified and colored by BPS data.</sub>
 
 <table>
@@ -27,21 +29,23 @@ My favorite question when evaluating a model is **what would a simpler method do
 <p><strong>Which flights are likely to arrive late?</strong></p>
 <p>XGBoost reached <strong>0.696 ROC AUC</strong> on 67,270 held-out departures from New York in 2013. The globe shows a separate network of historical routes.</p>
 <p><a href="https://flightscope-five.vercel.app/"><strong>Open globe</strong></a> · <a href="https://github.com/rrasa/flightscope">Model &amp; code</a></p>
+<a href="https://www.kaggle.com/code/rasyasamrid/nyc-flight-delays-an-xgboost-sensitivity-check"><img src="https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&amp;logo=kaggle&amp;logoColor=40C4FF" alt="Lihat Notebook Kaggle" /></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://f1-race-intelligence-gamma.vercel.app/"><img src="./assets/monza.svg" width="100%" alt="F1 Race Intelligence. Verstappen gained 0.312, 0.750 and 0.419 seconds across three sectors at Monza." /></a>
 <p><strong>How did Leclerc win with a slower best lap?</strong></p>
 <p>Verstappen’s best lap was 1.481 seconds faster. Sector two accounted for 50.6% of that gap. Compare both laps and test alternative pit stops.</p>
 <p><a href="https://f1-race-intelligence-gamma.vercel.app/"><strong>Explore telemetry</strong></a> · <a href="https://github.com/rrasa/f1-race-intelligence">Data &amp; code</a></p>
+<a href="https://www.kaggle.com/code/rasyasamrid/monza-2024-where-did-verstappen-gain-time"><img src="https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&amp;logo=kaggle&amp;logoColor=40C4FF" alt="Lihat Notebook Kaggle" /></a>
 </td>
 </tr>
 </table>
 
 | Project | What I learned | Explore |
 | :--- | :--- | :--- |
-| [AGRINUSA](https://github.com/rrasa/agrinusa) | Across 32 provinces, repeating last year’s rice yield beat XGBoost on 2024 MAE (0.116 vs 0.120 t/ha). | [Satellite map](https://agrinusa-seven.vercel.app/) |
-| [HUNIAN](https://github.com/rrasa/hunian) | On 1,623 held-out Surabaya listings, CatBoost’s median absolute error was Rp373 million. Large errors pulled the mean up to Rp1.004 billion. | [Housing map](https://hunian-black.vercel.app/) |
-| [CARTWISE](https://github.com/rrasa/cartwise) | Repeating the prior week beat Prophet over one 30-day test period (18.75% vs 24.93% WAPE). | [Sales dashboard](https://cartwise-vert.vercel.app/) |
+| [AGRINUSA](https://github.com/rrasa/agrinusa) | Across 32 provinces, repeating last year’s rice yield beat XGBoost on 2024 MAE (0.116 vs 0.120 t/ha). | [Satellite map](https://agrinusa-seven.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/east-java-ndvi-and-rice-yield-baselines) |
+| [HUNIAN](https://github.com/rrasa/hunian) | On 1,623 held-out Surabaya listings, CatBoost’s median absolute error was Rp373 million. Large errors pulled the mean up to Rp1.004 billion. | [Housing map](https://hunian-black.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/surabaya-housing-when-the-mean-error-misleads) |
+| [CARTWISE](https://github.com/rrasa/cartwise) | Repeating the prior week beat Prophet over one 30-day test period (18.75% vs 24.93% WAPE). | [Sales dashboard](https://cartwise-vert.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/olist-can-a-weekly-baseline-beat-prophet) |
 
 ## Research experience
 
@@ -53,7 +57,7 @@ My favorite question when evaluating a model is **what would a simpler method do
 
 ## Machine learning & analytics
 
-Six short notebooks show how I checked the published results. Each runs with Python 3.10+ from the repository root. Where raw labels are unavailable, the notebook identifies scores read from saved models.
+The Kaggle buttons above open interactive analyses. The six GitHub notebooks below check the published results against the project files. Each runs with Python 3.10+ from the repository root. Where raw labels are unavailable, the notebook identifies scores read from saved models.
 
 - [Provincial correlations](https://github.com/rrasa/nusantara-intelligence/blob/main/analysis-check.ipynb)
 - [Flight delay test split](https://github.com/rrasa/flightscope/blob/main/analysis-check.ipynb)
