@@ -10,9 +10,23 @@ I’m **Muhammad Rasya Samrid Pratama**, a Data Science undergraduate at Institu
 
 I start with a simple prediction and ask what the extra complexity buys us. A random forest cut housing price error by **51.4%** against a median baseline. For rice yields and retail sales, the simpler forecasts won.
 
-[Selected projects](#featured-data-science-projects) · [Model to API](#from-listings-to-an-api) · [Research](#research-experience) · [Reproduce results](#machine-learning--analytics)
+[Selected projects](#six-projects-to-explore) · [Model to API](#from-listings-to-an-api) · [Research](#research-experience) · [Reproduce results](#machine-learning--analytics)
 
-## Featured data science projects
+## Six projects to explore
+
+| Project & code | What I found | Explore |
+|---|---|---|
+| [FUNNEL](https://github.com/rrasa/funnel) | Audit purchase tracking before testing checkout changes. Of 4,848 buying sessions, 2,834 followed every measured step. | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/funnel/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/funnel-where-do-shoppers-leave) |
+| [PANGAN.AI](https://github.com/rrasa/pangan-ai) | The model beat the last price in just 5 of 27 tests across nine foods. | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/pangan-ai/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/pangan-ai-can-ml-beat-the-last-food-price) |
+| [NOCTURNA](https://github.com/rrasa/nocturna) | Measured night light rose in 16 cities within a 20 km radius. Medan saw the largest gain. | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/nocturna/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/nocturna-which-indonesian-cities-got-brighter) |
+| [HUNIAN](https://github.com/rrasa/hunian) | Median absolute error was Rp373 million on 1,623 listings. Large misses pushed the mean above Rp1 billion. | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/hunian/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/surabaya-housing-when-the-mean-error-misleads) |
+| [Nusantara Intelligence](https://github.com/rrasa/nusantara-intelligence) | Schooling and adjusted spending correlated at 0.672 across 38 Indonesian provinces in 2026. | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/nusantara-intelligence/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/schooling-and-spending-across-indonesia) |
+| [CARTWISE](https://github.com/rrasa/cartwise) | Repeating last week beat Prophet on a 30-day holdout (18.75% vs 24.93% WAPE). | [Case study](https://rasya-portfolio-taupe.vercel.app/projects/cartwise/?lang=en) · [Notebook](https://www.kaggle.com/code/rasyasamrid/olist-can-a-weekly-baseline-beat-prophet) |
+
+**Business intelligence** · [StoreOps in Power BI and Excel](https://github.com/rrasa/funnel/tree/main/store-ops) — monthly conversion and revenue from 360,129 store sessions. [Download both files](https://rasya-portfolio-taupe.vercel.app/StoreOps.zip).
+
+<details><summary>More project demos, including flights, Formula 1 and agriculture</summary>
+
 
 <a href="https://nusantara-intelligence.vercel.app/"><img src="./assets/nusantara.svg" width="100%" alt="Nusantara Intelligence. Open the interactive atlas of Indonesia’s 38 provinces, shown here by 2026 Human Development Index rank." /></a>
 
@@ -48,6 +62,8 @@ I start with a simple prediction and ask what the extra complexity buys us. A ra
 | [AGRINUSA](https://github.com/rrasa/agrinusa) | Across 32 provinces, repeating last year’s rice yield beat XGBoost on 2024 MAE (0.116 vs 0.120 t/ha). | [Satellite map](https://agrinusa-seven.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/east-java-ndvi-and-rice-yield-baselines) |
 | [HUNIAN](https://github.com/rrasa/hunian) | On 1,623 held-out Surabaya listings, CatBoost’s median absolute error was Rp373 million. Large errors pulled the mean up to Rp1.004 billion. | [Housing map](https://hunian-black.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/surabaya-housing-when-the-mean-error-misleads) |
 | [CARTWISE](https://github.com/rrasa/cartwise) | Repeating the prior week beat Prophet over one 30-day test period (18.75% vs 24.93% WAPE). | [Sales dashboard](https://cartwise-vert.vercel.app/)<br>[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/olist-can-a-weekly-baseline-beat-prophet) |
+
+</details>
 
 ## From listings to an API
 
